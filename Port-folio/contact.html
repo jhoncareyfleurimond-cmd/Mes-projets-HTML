@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Page: Contact - contact.html -->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Portfolio</title>
+  <meta name="description" content="Formulaire de contact et coordonnées">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Contact</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="about.html">À propos</a></li>
+          <li><a href="projets.html">Projets</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Formulaire de contact -->
+    <section >
+      <h2 id="contact-title">Me contacter</h2>
+      <form action="" method="post" class="contact-form" novalidate>
+
+        <!-- Nom -->
+        <label for="name">Nom</label><br>
+        <input type="text" id="name" name="name" required aria-required="true"><br><br>
+
+        <!-- Email  -->
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" required aria-required="true"><br><br>
+
+        <!-- Sujet -->
+        <label for="subject">Sujet</label><br>
+        <input type="text" id="subject" name="subject" required><br><br>
+
+        <!-- Message textarea -->
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" rows="6" required></textarea><br><br>
+
+        <!-- Options: checkboxes -->
+        <fieldset>
+          <legend>Options</legend>
+          <label><input type="checkbox" name="options" value="newsletter"> S'abonner à la newsletter</label>
+          <label><input type="checkbox" name="options" value="portfolio-pdf"> Recevoir le portfolio en PDF</label>
+        </fieldset>
+
+        <!-- Bouton d'envoi -->
+        <button type="submit">Envoyer</button>
+      </form>
+
+      <!-- Coordonnées de contact -->
+      <section class="coords">
+        <h3 id="coords">Coordonnées</h3>
+        <p>Email: <a href="mailto:jhoncareyfleurimond@gmail.com">jhoncareyfleurimond@gmail.com</a></p>
+        <p>Téléphone: <a href="tel:+(509) 3648-2821">+(509) 3648-2821</a></p>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer avec copyright -->
+  <footer class="Portfolio-footer">
+    <div class="container">
+      <p>&copy; 2026 — Tous droits réservés.<br> 
+        Développé par Ing Jhon Carey FLEURIMOND</p>
+    </div>
+  </footer>
+</body>
+</html>

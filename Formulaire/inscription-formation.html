@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription-Formation</title>
+</head>
+<body>
+    <h1>Formulaire d'inscription </h1>
+
+    <form action="" method="post">
+
+        <!-- Groupe 1 : Informations personnelles -->
+        <fieldset>
+        <legend><strong>Informations personnelles</strong></legend>
+
+            <!-- Nom -->
+            <label for="nom"><strong><em>Nom</em></strong><span>*</span></label><br>
+            <input type="text" id="nom" name="nom" placeholder="Fleurimond" minlength="2" required /><br><br>
+
+            <!-- Prénom -->
+            <label for="prenom"><strong><em>Prénom</em></strong><span>*</span></label><br>
+            <input type="text" id="prenom" name="prenom" placeholder="Jhon Carey" minlength="2" required /><br><br>
+
+            <!-- Date de naissance -->
+            <label for="naissance"><strong><em>Date de naissance</em></strong><span>*</span></label><br>
+            <input type="date" id="naissance" name="naissance" max="2008-01-01" required title="Date maximale: 2008-01-01" /><br><br>
+
+            <!-- Civilité -->
+            <label for="civilite"><strong><em>Civilité</em></strong><span>*</span></label>
+            <select id="civilite" name="civilite" required>
+                <option value="">-- Sélectionnez --</option>
+                <option value="M.">M.</option>
+                <option value="Mme">Mme</option>
+                <option value="Autre">Autre</option>
+            </select><br><br>
+
+        </fieldset>
+        <!-- Groupe 2 : Coordonnées -->
+        <fieldset>
+            <legend><strong>Coordonnées</strong></legend>
+
+            <!-- Email -->
+            <label for="email"><strong><em>Email</em></strong><span>*</span></label><br>
+            <input type="email" id="email" name="email" placeholder="exemple@mail.com" required /><br><br>
+
+            <!-- Téléphone -->
+            <label for="tel"><strong><em>Téléphone</em></strong><span>*</span></label><br>
+            <input type="text" id="tel" name="tel" placeholder="+50912345678" pattern="^\+509[0-9]{8}$" title="Format: +509 suivi de 8 chiffres" required /><br><br>
+
+            <!-- Ville -->
+            <label for="ville"><strong><em>Ville</em></strong><span>*</span></label><br>
+            <input type="text" id="ville" name="ville" placeholder="Cayes" required /><br><br>
+
+            <!-- Pays -->
+            <label for="pays"><strong><em>Pays</em></strong><span>*</span></label>
+            <select id="pays" name="pays" required>
+                <option value="Haïti" selected>Haïti</option>
+                <option value="Canada">Canada</option>
+                <option value="France">France</option>
+                <option value="États-Unis">États-Unis</option>
+                <option value="Autre">Autre</option>
+            </select>
+
+        </fieldset>
+
+        <!-- Groupe 3 : Formation -->
+        <fieldset>
+            <legend><strong>Formation</strong></legend>
+
+            <!-- Formation choisie -->
+            <label for="formation"><strong><em>Formation choisie</em></strong><span>*</span></label>
+            <select id="formation" name="formation" required>
+                <option value="">-- Sélectionnez --</option>
+                <option value="HTML/CSS">HTML/CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="React">React</option>
+                <option value="Pack complet">Pack complet</option>
+            </select>
+
+            <!-- Niveau actuel -->
+            <p><strong><em>Niveau actuel</em></strong><span>*</span></p>
+            <label class="inline"><input type="radio" name="niveau" value="Débutant" required /> Débutant</label>
+            <label class="inline"><input type="radio" name="niveau" value="Intermédiaire" /> Intermédiaire</label>
+            <label class="inline"><input type="radio" name="niveau" value="Avancé" /> Avancé</label><br><br>
+
+            <!-- Date de début souhaitée (à partir d'aujourd'hui) -->
+            <label for="debut"><strong><em>Date de début souhaitée</em></strong></label><br>
+            <input type="date" id="debut" name="debut" required min="2026-05-15" /><br><br>
+            
+            <!-- Motivation -->
+            <label for="motivation"><strong><em>Motivation </em></strong></label><br>
+            <textarea id="motivation" name="motivation" rows="10" maxlength="500" placeholder="Expliquez pourquoi vous souhaitez suivre cette formation "></textarea>
+
+        </fieldset>
+
+        <!-- Groupe 4 : Options -->
+        <fieldset>
+            <legend><strong>Options</strong></legend>
+
+            <!-- Modalité -->
+            <p><strong><em>Modalité </em></strong><span>*</span></p>
+            <label class="inline"><input type="radio" name="modalite" value="Présentiel" required /> Présentiel</label>
+            <label class="inline"><input type="radio" name="modalite" value="En ligne" /> En ligne</label>
+            <label class="inline"><input type="radio" name="modalite" value="Hybride" /> Hybride</label><br>
+
+            <!-- Horaires préférés -->
+            <p><strong><em>Horaires préférés </em></strong></p>
+            <label class="inline"><input type="checkbox" name="horaire" value="Matin" /> Matin</label>
+            <label class="inline"><input type="checkbox" name="horaire" value="Après-midi" /> Après-midi</label>
+            <label class="inline"><input type="checkbox" name="horaire" value="Soir" /> Soir</label>
+
+            <!-- Newsletter -->
+            <p><label><input type="checkbox" name="newsletter" /> Recevoir la newsletter</label></p>
+
+        </fieldset>
+
+        <!-- Groupe 5 : Validation -->
+        <fieldset>
+            <legend><strong>Validation</strong></legend>
+
+            <label><input type="checkbox" id="cgv" name="cgv" required /> J'accepte les conditions générales <span>*</span></label><br><br>
+
+            <div class="actions">
+                <button type="submit">Valider mon inscription</button>
+                <button type="reset">Effacer</button>
+            </div>
+
+           <p> Retourner a l'ecran d'acceuil <br><a href="index.html">Acceuil</a></p>
+
+        </fieldset>
+
+    </form>
+</body>
+</html>
